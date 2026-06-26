@@ -1,0 +1,12 @@
+{
+  "bundleFormatVersion": 2,
+  "bundleVersion": "26.416.11627",
+  "bundledSkills": [
+    "skills/skills/slides",
+    "skills/skills/spreadsheets"
+  ],
+  "nodeVersion": "v24.14.0",
+  "pythonVersion": "3.12.13",
+  "targetArch": "x64",
+  "targetPlatform": "win32"
+}
